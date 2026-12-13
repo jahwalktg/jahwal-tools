@@ -809,7 +809,7 @@ var FACES={"ready":"data:image/webp;base64,UklGRng7AABXRUJQVlA4WAoAAAAQAAAApwAAp
       host.appendChild(row);
     });
     $('vBase').value=fmt(S.base);$('vExpertMax').value=fmt(S.expertMax);
-    $('baseHelp').textContent='기준액 '+fmt(S.base)+'원은 어림값입니다(시장진입형 62,080원 × 월 약 22일 + 주차 4~5일 + 실비). 사업단 예산 계산기에서 나온 1인 월 인건비(사회보험 제외)로 바꿔 넣으세요. 전문인력 한도 '+fmt(EXPERT_MAX)+'원은 '+YV+'년 지침 값입니다.';
+    $('baseHelp').textContent='기준액 '+fmt(S.base)+'원은 어림값입니다(시장진입형 '+fmt(((R&&R.v('wage.day'))||{market:62080}).market)+'원 × 월 약 22일 + 주차 4~5일 + 실비). 사업단 예산 계산기에서 나온 1인 월 인건비(사회보험 제외)로 바꿔 넣으세요. 전문인력 한도 '+fmt(EXPERT_MAX)+'원은 '+YV+'년 지침 값입니다.';
   }
   var lastRows=[];
   function render(){

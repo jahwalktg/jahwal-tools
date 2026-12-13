@@ -359,7 +359,7 @@ body.big .bar{margin-top:28px;height:24px}
       </div>
       <p class="note" id="copyNote" role="status"></p>
 
-      <p class="rule"><strong>예상액입니다.</strong> 보수액은 2026년 자활사업 안내 75쪽의 표준소득액(유형별 1일 단가 × 26일, 실비 제외)으로, 지침은 "사회보험 소득신고 등 월평균 소득 적용이 필요한 경우 활용"한다고 합니다. 요율은 2026년 고시 값(국민연금 9.5%, 건강보험 7.19%, 장기요양 0.9448%, 고용보험 실업급여 1.8% + 고용안정·직업능력개발 0.25%, 산재보험은 업종별이라 평균 1.47%를 넣어 두었습니다)이고 해마다 바뀌니 공단 안내로 확인하세요. 1인 금액은 10원 미만 버림, 국민연금은 보수액 1,000원 미만 버림과 상·하한 적용. 생계·의료급여 수급자는 건강보험 대신 의료급여라 건강·장기요양을 끄고 보세요. 산재보험은 기관이 전액 부담합니다. 실제 고지액은 공단 기준으로 정해집니다.</p>
+      <p class="rule"><strong>예상액입니다.</strong> 보수액은 화면 위 「기준 연도」의 표준소득액(유형별 1일 단가 × 26일, 실비 제외 — 2026년은 자활사업 안내 75쪽, 2027년은 「2027년 자활급여」 단가 확정 안내)으로, 지침은 "사회보험 소득신고 등 월평균 소득 적용이 필요한 경우 활용"한다고 합니다. 요율은 2026년 고시 값(국민연금 9.5%, 건강보험 7.19%, 장기요양 0.9448%, 고용보험 실업급여 1.8% + 고용안정·직업능력개발 0.25%, 산재보험은 업종별이라 평균 1.47%를 넣어 두었습니다)이고 해마다 바뀌니 공단 안내로 확인하세요. 1인 금액은 10원 미만 버림, 국민연금은 보수액 1,000원 미만 버림과 상·하한 적용. 생계·의료급여 수급자는 건강보험 대신 의료급여라 건강·장기요양을 끄고 보세요. 산재보험은 기관이 전액 부담합니다. 실제 고지액은 공단 기준으로 정해집니다.</p>
 
       <div class="guide">
         <span class="guide-face"><img id="guideFace" alt="" width="56" height="56"></span>
@@ -868,7 +868,7 @@ var FACES={"ready":"data:image/webp;base64,UklGRng7AABXRUJQVlA4WAoAAAAQAAAApwAAp
     setFace(face);$('guideMsg').textContent=g;
     $('status').textContent='월 '+fmt(c.sumAll*head);document.title='월 '+fmt(c.sumAll*head)+'원 | 사회보험 예상 계산기';
     $('pos').textContent='1인 본인 공제 '+fmt(c.sumW);$('pos').setAttribute('aria-label',$('pos').textContent+'. 누르면 결과 표로 이동');
-    $('exNote').hidden=!(S.type==='market'&&!S.part&&S.pay===1614080&&S.head===11);
+    $('exNote').hidden=!(S.type==='market'&&!S.part&&S.pay===_M.market&&S.head===11);
   }
 
   /* 이벤트 */
